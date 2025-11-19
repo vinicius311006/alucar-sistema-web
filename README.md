@@ -56,10 +56,10 @@ Antes de começar, você vai precisar ter instalado em sua máquina o [Git](http
 
 ```bash
 # 1. Clone este repositório
-$ git clone [https://github.com/SEU_USUARIO/alucar-sistema.git](https://github.com/SEU_USUARIO/alucar-sistema.git)
+$ git clone [https://github.com/vinicius311006/alucar-sistema-web.git](https://github.com/vinicius311006/alucar-sistema-web.git)
 
 # 2. Acesse a pasta do projeto no terminal/cmd
-$ cd alucar-sistema
+$ cd alucar-sistema-web
 
 # 3. Instale as dependências
 $ npm install
