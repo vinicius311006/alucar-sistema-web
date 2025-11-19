@@ -1,0 +1,129 @@
+.conteiner-login {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+}
+
+
+.caixa-texto {
+    width: 300px;
+    height: 350px;
+    background-color: #c9c9c9;
+    border-radius: 20px;
+}
+
+.caixa-texto h1 {
+    text-align: center;
+    font-size: 60px;
+    font-weight: 600;
+    margin-bottom: 9%;
+    margin-top: 20%;
+}
+
+.caixa-texto p {
+    text-align: center;
+    font-size: 20px;
+    margin-bottom: 5%;
+    font-weight: 400;
+    margin-right: 5%;
+}
+
+.caixa-login {
+    width: 500px;
+    height: 500px;
+    background-color: #b6b6b6;
+    border-radius: 20px;
+    box-shadow: 10px 10px 10px rgb(80, 80, 80);
+    position: relative;
+    z-index: 1;
+    margin-left: -15px;
+}
+
+.caixa-login label {
+    font-size: 25px;
+    font-weight: 400;
+}
+
+.caixa-login form {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.caixa-login input {
+    width: 100%;
+    border: 0px;
+    background-color: #b6b6b6;
+    border-bottom: 1px solid rgb(255, 255, 255);
+    padding: 5px;
+    font-size: 20px;
+}
+
+.email {
+    margin-bottom: 10%;
+}
+
+.senha {
+    margin-bottom: 5%;
+}
+
+.botao {
+    text-align: center;
+}
+
+.botao button {
+    background-color: black;
+    color: white;
+    padding: 20px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.criar-conta {
+    display: flex;
+    align-items: center;
+    margin-top: 5%;
+}
+
+.criar-conta h2 {
+    font-size: 22px;
+    font-weight: 500;
+}
+
+.link {
+    margin-left: 10px;
+}
+
+#erro {
+    display: none;
+    justify-items: center;
+    justify-content: center;
+}
+
+#sucesso {
+    display: none;
+    justify-items: center;
+    justify-content: center;
+}
+
+@media screen and (max-width: 810px) {
+
+    .caixa-texto {
+        display: none;
+    }
+
+    .caixa-login {
+        margin: 0;
+        width: 80vw;
+        height: 50vh;
+    }
+}
